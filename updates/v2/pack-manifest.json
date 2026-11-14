@@ -1,0 +1,546 @@
+{
+  "schema": 2,
+  "name": "Sima 0.5",
+  "version": "0.5",
+  "createdAt": "2026-11-14T14:13:41.424Z",
+  "baseUrl": "./files/0.5/",
+  "files": [
+    {
+      "path": "config/immersive_portals.json",
+      "size": 403,
+      "sha256": "75d111cf3284c7d5178ac9d8bf8adecd8beaba1a4e8b1160f68e7d01785a4c7b"
+    },
+    {
+      "path": "config/sodium-mixins.properties",
+      "size": 258,
+      "sha256": "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+    },
+    {
+      "path": "config/sodium-options.json",
+      "size": 744,
+      "sha256": "14af2a72b9a5fd3aaad2296a71b024621f199127b7f301079e4d2453e05214bc"
+    },
+    {
+      "path": "mods/architectury-fabric-21.0.7.jar",
+      "size": 587038,
+      "sha256": "0f57afbd3dcddd0b7304c22d712ccf5437e2c41270ec08bd2d8c4e1df0a6d627"
+    },
+    {
+      "path": "mods/Autumn-Maple-Garland-1.0.3+mc26.2-INVENTORY-FIX.jar",
+      "size": 17056,
+      "sha256": "7937d9e22570437d8bea8907aa588fa1e7ef7ce327f89835fc71e92641a8f73f"
+    },
+    {
+      "path": "mods/Bathroom-0.5.11-CREATIVE-INVENTORY-API-FIX-Fabric-MC26.2.jar",
+      "size": 648964,
+      "sha256": "16dc17aa65208dd154125072bea94693d506d466a611007406dc7790f13b8237"
+    },
+    {
+      "path": "mods/better-riding-1.9.8+26.2-DIRECT-SKIN-LAYER-FIX.jar",
+      "size": 20742,
+      "sha256": "3916471685fab10c366c48f38bd503499258ef266a0d2dbc92b6fc0e37073a32"
+    },
+    {
+      "path": "mods/campfire-comfort-1.0.3+mc26.2.jar",
+      "size": 14183,
+      "sha256": "a355466920fc1312f772e8cf206d7e197d8f7dd4542eff9f7838b1c6f522294e"
+    },
+    {
+      "path": "mods/ChickenFeathers-1.0.0+26.2.jar",
+      "size": 9538,
+      "sha256": "338e901bff067419a2d20f6d39f8ebac0b29440f60bfc3edc46cfa0a5a649c68"
+    },
+    {
+      "path": "mods/CozyApiary-1.0.6+mc26.2-ROOF-RIDGE-FIX.jar",
+      "size": 184284,
+      "sha256": "5571240f0c76d9b60013caee2f5ee3dee7a3c7a25db44e91ae0591a18bcd1f93"
+    },
+    {
+      "path": "mods/CozyConcreteKitchen-1.5.9+mc26.2-FRIDGE-CLICK-CRASH-FIX3.jar",
+      "size": 653588,
+      "sha256": "37f7f96a9b17eaac66b24c5fcb3707e79840db45b0db90aa09ce4ae58bd7a61a"
+    },
+    {
+      "path": "mods/CozyKitchenCabinets-1.7.8+mc26.2-SOFAS-CONNECTION-ONLY-FIX.jar",
+      "size": 1683617,
+      "sha256": "716f2bbd319075e4d5888f15355c470a30d70aede7101990ab620d2119587561"
+    },
+    {
+      "path": "mods/CozyKoreanStoves-1.6.7+mc26.2-POT-TEXTURE-ATLAS-FIX.jar",
+      "size": 2730257,
+      "sha256": "65678babd2f161f53045fcc12e8b5a19673cecc8321aab2183d3c4d8254ff5a3"
+    },
+    {
+      "path": "mods/CozyLights-1.3.1+mc26.2-HITBOX-FIX.jar",
+      "size": 53632,
+      "sha256": "a65db22ca174bc00d6a4eae56822a2cfa1401a59ad193b17a736e15450edb4b6"
+    },
+    {
+      "path": "mods/CozyMusicDecor-1.5.1+mc26.2-MISSING-CLASS-FIX.jar",
+      "size": 4009731,
+      "sha256": "ae603d39e37a18e181b8837fe5e5e07bec57e8e1233585636d5564bf86d94c77"
+    },
+    {
+      "path": "mods/CozyPaintings-1.3.4+mc26.2-QUALITY-FLORAL-VASES.jar",
+      "size": 3167679,
+      "sha256": "803556e3405916315e8bf22e1c7991a1f6f099b4c1d21ad8725430853ff1caaf"
+    },
+    {
+      "path": "mods/CozyStorage-1.0.8-26.2-PACKED-FULL-CRATES-BASKETS.jar",
+      "size": 235040,
+      "sha256": "f7dd7ccd234ed57bfa2317875d1989c56c05c31ccae06719a4406c3a24862434"
+    },
+    {
+      "path": "mods/CozyWallpapers-1.4.3+mc26.2-STARTUP-HALF-BREAK-FIX.jar",
+      "size": 9307689,
+      "sha256": "c83db09c7ed23bb91f33558e0c0acb052f9c099cc0d2a99959ff4c665c7bc401"
+    },
+    {
+      "path": "mods/day-counter-1.2.0+mc26.2.jar",
+      "size": 6071,
+      "sha256": "cd9bc42b647f7b6b73b00cffbb48f3f80783f2cc09c3ec9089139ec127eb9753"
+    },
+    {
+      "path": "mods/elytra-slot-1.2.jar",
+      "size": 32326,
+      "sha256": "e90fdf481898fb03248ffa57c521f98897fa5c77930a8163f96a219eacc4e1e9"
+    },
+    {
+      "path": "mods/fabric-api-0.155.2+26.2.jar",
+      "size": 2530080,
+      "sha256": "d6518c770024cbe8a556248f16fcdbb91c6a62f50227a6c3bae8190511e2c1b8"
+    },
+    {
+      "path": "mods/FloodCleaner-1.0.0-Fabric-MC26.2.jar",
+      "size": 11080,
+      "sha256": "46e2d17a22fa1352aa49c7ea28ad342b764e23c5248ecf4fdc1830836c4d9077"
+    },
+    {
+      "path": "mods/iris-fabric-1.11.2+mc26.2.jar",
+      "size": 2820763,
+      "sha256": "df0e2ccddaea17b191eda32b21c979e131bc9d4ef4f831113b50b461fc4a3804"
+    },
+    {
+      "path": "mods/jei-26.2-fabric-30.29.0.198.jar",
+      "size": 1839279,
+      "sha256": "f312694c84772d3fbaacdfd38b23030b59229edb98b5270422017953a4b703cb"
+    },
+    {
+      "path": "mods/KasperOfflineSkin-1.0.0-mc26.2.jar",
+      "size": 6372,
+      "sha256": "0d7531f533c21f2544975409eb469c02c29d272719c47e560c51e72c97924d36"
+    },
+    {
+      "path": "mods/Kaspers-Chunk-Anchor-1.1.2+mc26.2-RMB-CRASH-FIX.jar",
+      "size": 11632,
+      "sha256": "ed22194e56e2ad40be36a09eba80f862b753aac374699fbc0b526eebf3b27094"
+    },
+    {
+      "path": "mods/Kaspers-Diagonal-Fences-2.0.2+mc26.2-UV-FIX.jar",
+      "size": 39540,
+      "sha256": "cc43148afc06054872cbe7285ec5e4e947eacdd8c15e049847a7dc10f57e78c2"
+    },
+    {
+      "path": "mods/Kaspers-Player-Fence-Jump-1.0.2+mc26.2-NO-MIXIN.jar",
+      "size": 5229,
+      "sha256": "b8718abe100563520ada1dc99f82571ce080ed8ed10bbf37192f13185f3b6003"
+    },
+    {
+      "path": "mods/Kaspers-Seasons-0.5.2+mc26.2-GLOBAL-RENDER-MIXIN-FIX.jar",
+      "size": 204499,
+      "sha256": "ee5098ca84711b0fd07b2a88ac25892ec0d6c06ffc0fe4ef751f28c078b8a980"
+    },
+    {
+      "path": "mods/KaspersBears-1.0.14+mc26.2-RIDING-GROUND-STATE-FIX.jar",
+      "size": 55329,
+      "sha256": "9f4d5b6d56148987d5fa66a91a66eb0312c62c206819b03c6eabc716e7e069c2"
+    },
+    {
+      "path": "mods/KaspersBookshelfPlus-1.1.9+mc26.2-NO-TEXTURES.jar",
+      "size": 8449003,
+      "sha256": "4e1e83f536e6df10fb92caabe960b1af8cf3d5fa9dc3e00824f87bd8892fc6a7"
+    },
+    {
+      "path": "mods/KaspersBuriedFinds-1.0.1+mc26.2-BLOCK-DROP.jar",
+      "size": 4786,
+      "sha256": "96e8250a29a19e6be9c54daadae2b3fd9c41bfa1e6fafd505387bc1d68d442ff"
+    },
+    {
+      "path": "mods/KaspersTemperature-1.5.5+mc26.2-HEAT-SOURCES-MIXIN-FIX.jar",
+      "size": 51053,
+      "sha256": "de3eac410c2ab8436de6b642231d1da79d2ca08a5564273f5ebad0431fb4422e"
+    },
+    {
+      "path": "mods/KaspersThirst-1.1.0+mc26.2-ALL-FOOD-HYDRATION.jar",
+      "size": 18233,
+      "sha256": "e1d68ab4fe0b3920719cfb4ca6b41705838e6ea93d4e473f55fd897f64120674"
+    },
+    {
+      "path": "mods/KaspersVanillaBricksTexture-1.0.0+mc26.2.jar",
+      "size": 669326,
+      "sha256": "117982378d51e1c9798b542b6c98d04d57510e2724238b5f4bcb6a15343583ce"
+    },
+    {
+      "path": "mods/KnittedComfort-0.2.2.jar",
+      "size": 33616,
+      "sha256": "6ecbbdb9bccd7c0be73c77ccac1163a242655c4cca5d29fad7a2f7be8cb3bdc0"
+    },
+    {
+      "path": "mods/leonardo-gear-1.3.13+mc26.2-VANILLA-FLIGHT-ANIMATION-BOOTS-FLIGHT-FIX.jar",
+      "size": 193176,
+      "sha256": "94e407971309455e5d6ffe10b76585f3498731459dbbcadafc31249c4f58b5ea"
+    },
+    {
+      "path": "mods/LuxeHeadphones-1.6.5+26.2-AUTUMN-VOLUME-KEYMAP-FIX.jar",
+      "size": 101611845,
+      "sha256": "dc02d00232a2d12c7eb8c9097ffbec64c1274838594081cdc30393f483439844"
+    },
+    {
+      "path": "mods/LuxeRadio-1.4.5+26.2-AUTUMN-VOLUME-KEYMAP-FIX.jar",
+      "size": 59519016,
+      "sha256": "05e29b1d54d7ca7bbc90d477413aae082abb939d1d2a4cf3ca1a31e8b8bf9c03"
+    },
+    {
+      "path": "mods/Placeable-Pumpkin-Pie-1.0.4-mc26.2-PLACEMENT-3D-ITEM-FIX.jar",
+      "size": 17052,
+      "sha256": "e87991d33bf4813d65abb5afb537103d84ebfdbeb367e81782bf98361dc6f615"
+    },
+    {
+      "path": "mods/potion-bottles-3d-rebuilt-2.2.1+mc26.2-WARMTH-COMPAT.jar",
+      "size": 499741,
+      "sha256": "2a050638a87f55271468d4ffbbf037adefcc4670ede812ec522a2a9ee19b3abc"
+    },
+    {
+      "path": "mods/RanchTroughs-1.5.4+26.2-FEED-VISUAL-FIX.jar",
+      "size": 450994,
+      "sha256": "fe75d47116cf7c4f214382d6a30616c4b303c6950efb184e3bea06400085686f"
+    },
+    {
+      "path": "mods/RanchWorkstations-2.0.3+26.2-VANILLA-STONECUTTER.jar",
+      "size": 68341,
+      "sha256": "ab7c0dc4754054c72aee4bc2d0402a293577b6dde0086608b2ffae6d5a3e0971"
+    },
+    {
+      "path": "mods/RandomDrills-1.3.0-EXPANDED-MINING-Fabric-MC26.2.jar",
+      "size": 126144,
+      "sha256": "92fcc5e7220ed61108bc0fed2fd74c47b807efe5b81d67b483aa8272b4cfbe5b"
+    },
+    {
+      "path": "mods/realistic-tree-feller-1.3.0+mc26.2-CLEAN-REBUILD.jar",
+      "size": 21975,
+      "sha256": "508169d225659efc80b309815f5dd9586f4a618a8893513819377239cc5d048f"
+    },
+    {
+      "path": "mods/realistic-worldgen-mega-spruce-highlands-rocky-coasts-fabric-26.2-1.5.1.jar",
+      "size": 97555,
+      "sha256": "153d39ddaf46c678b28eedb46ab9d8dd9f0d991293a3916ef1a0476deb6acd3e"
+    },
+    {
+      "path": "mods/RottenFleshToLeather-1.0.0+26.2.jar",
+      "size": 1935,
+      "sha256": "918090da1152bf244065c980ebc28b8405b8feb044be4f355b16a5d58deea255"
+    },
+    {
+      "path": "mods/seamlessportals-fabric-1.0.0.jar",
+      "size": 4327787,
+      "sha256": "ef9723bd901cd1656ca7146f56a4cd7e6a0889f2f3edfae928e43ad2f95d10c6"
+    },
+    {
+      "path": "mods/SimaCraft-Ambient-Details-1.0.0+mc26.2.jar",
+      "size": 31517,
+      "sha256": "f31e24bd1c3b8bda5a8a5c0d804297583cd54a392cc7b2a69382a015968164f7"
+    },
+    {
+      "path": "mods/SimaCraft-Art-Studio-1.1.0+mc26.2.jar",
+      "size": 176888,
+      "sha256": "349fa902c4a6f382f90746b04bfa08ccd1d50d9eb08450d302c22f87072a27af"
+    },
+    {
+      "path": "mods/SimaCraft-Atmospheric-Audio-1.0.1+mc26.2.jar",
+      "size": 5579642,
+      "sha256": "acdc8efe33a44a44cb36c10ee74cb678e830e31448679cbd22eb87f3a820a820"
+    },
+    {
+      "path": "mods/SimaCraft-Back-Slot-1.0.0+mc26.2.jar",
+      "size": 27583,
+      "sha256": "bafdf2c75991a104035cd9bff96a9b740ddbb4991125c9c135e8defdca5c48bf"
+    },
+    {
+      "path": "mods/SimaCraft-Building-Shapes-1.0.0+mc26.2.jar",
+      "size": 1285017,
+      "sha256": "e5c521388b6c8699830bed5edd736774f94a8fc47e9b89da379a19f3f13a9504"
+    },
+    {
+      "path": "mods/SimaCraft-Campfire-Guard-1.0.0+mc26.2.jar",
+      "size": 11000,
+      "sha256": "a38d7344def02083cdefeca4371cc6e24c7314d43a639b82a7c1604664f9ee38"
+    },
+    {
+      "path": "mods/SimaCraft-Chromatic-Void-1.0.0+mc26.2.jar",
+      "size": 33292,
+      "sha256": "f3101401c3b9d80c81ce2d75cce17ae7e4cc2cae24c9d0abde343437a3996309"
+    },
+    {
+      "path": "mods/SimaCraft-Connected-Beds-1.0.0+mc26.2.jar",
+      "size": 50411,
+      "sha256": "6416755b9a38917009836eefd7a57dade8a34d3e933ed272520a5b25e5921730"
+    },
+    {
+      "path": "mods/SimaCraft-Curtain-Patterns-1.0.0+mc26.2.jar",
+      "size": 61509,
+      "sha256": "f8de0641286d059af9c85d78395b1f65333d0132bba80a3fbdc8c67d34d6d8a0"
+    },
+    {
+      "path": "mods/SimaCraft-Curtains-1.0.0+mc26.2.jar",
+      "size": 118252,
+      "sha256": "a5bade9f39d523425636b44d2cd699ba35355d7057177d75e600a9a6675b5b1b"
+    },
+    {
+      "path": "mods/SimaCraft-Explored-Map-1.0.0+mc26.2.jar",
+      "size": 27501,
+      "sha256": "fbb716014716cf0ed6f0ed3577a0dab1251879aed85066d83178237f4a05c78f"
+    },
+    {
+      "path": "mods/SimaCraft-Free-Placement-1.0.0+mc26.2.jar",
+      "size": 24460,
+      "sha256": "89a156287d7b2e74812ceb88994c21b9b877d3110aac712774fcf69e2f1c1c76"
+    },
+    {
+      "path": "mods/SimaCraft-Fresh-World-Morning-1.0.0+mc26.2.jar",
+      "size": 4204,
+      "sha256": "fb846802ee370d1eb85ff3701f046120acf44070300bd9d7a126cbdb82776ce0"
+    },
+    {
+      "path": "mods/SimaCraft-Home-Details-1.0.0+mc26.2.jar",
+      "size": 56558,
+      "sha256": "56d12fbf0f1d24842323100db2bd1b04e06042b81b1c4e1dfa37d92c4a6776b1"
+    },
+    {
+      "path": "mods/SimaCraft-Industrial-Vent-1.0.0+mc26.2.jar",
+      "size": 35831,
+      "sha256": "fd7ffd1ab010028d03849a6fec86268196891d9412feb0550fa7e3cc16662157"
+    },
+    {
+      "path": "mods/SimaCraft-Leonardo-Cache-1.0.0+mc26.2.jar",
+      "size": 4735,
+      "sha256": "502a7dae1e7fe19b871f55f1949378e55f706ae146ac8686fbcdf7aab963b6c3"
+    },
+    {
+      "path": "mods/SimaCraft-Masonry-1.0.0+mc26.2.jar",
+      "size": 2301271,
+      "sha256": "9296cfa06aadb3ce3d22eb5694440f3aace58398d290de7d0ec358458d8787cc"
+    },
+    {
+      "path": "mods/SimaCraft-Mob-Carrier-1.0.0+mc26.2.jar",
+      "size": 20187,
+      "sha256": "4bb118c8c3f0511cb9be1af72b144f6b6e456ce843a311319bbccfaad0b1cb18"
+    },
+    {
+      "path": "mods/SimaCraft-Path-Support-1.0.0+mc26.2.jar",
+      "size": 3635,
+      "sha256": "5a43b25e04df3e604b8d515e6a99c537e8de9e188a2befdee68bdbddff7ffa2d"
+    },
+    {
+      "path": "mods/SimaCraft-Patterned-Windows-1.0.0+mc26.2.jar",
+      "size": 24440957,
+      "sha256": "c17c14e27ee2254469000e38082dbc6289a35332a7910db13381ff0a123b16d3"
+    },
+    {
+      "path": "mods/SimaCraft-Performance-1.0.0+mc26.2.jar",
+      "size": 9453,
+      "sha256": "f45b7972aed40e6cc214cdfa300bc7969ee825bee4a2a6b31ee36b724d22d2f2"
+    },
+    {
+      "path": "mods/SimaCraft-Photography-1.0.0+mc26.2.jar",
+      "size": 152739,
+      "sha256": "21e236804e9c6c16a028bab7183e9dbb597471261d152620fa382e3849d479a8"
+    },
+    {
+      "path": "mods/SimaCraft-Poultry-Life-1.0.0+mc26.2.jar",
+      "size": 235695,
+      "sha256": "3709d8064ac16e9042a8ba5ff53d689083f91869fde9a14d05e729056a23c507"
+    },
+    {
+      "path": "mods/SimaCraft-Radio-Jazz-1.0.1+mc26.2.jar",
+      "size": 5185110,
+      "sha256": "cff12aa625ad8fbbff48a8eec153c2245d83b735c62bec4eef8a9b9e7b5a6bb8"
+    },
+    {
+      "path": "mods/SimaCraft-Radio-Sync-1.0.0+mc26.2.jar",
+      "size": 31449,
+      "sha256": "0125338695bca08ce0803e41071c08d6a90859d4e390dacc1324cd0fafcaca09"
+    },
+    {
+      "path": "mods/SimaCraft-Recycling-1.0.0+mc26.2.jar",
+      "size": 27400,
+      "sha256": "274d1d535741f7102cef805bc7ba87c0f94b5585a5bb9b1759be02773bed64ee"
+    },
+    {
+      "path": "mods/SimaCraft-Rugs-1.0.0+mc26.2.jar",
+      "size": 489848,
+      "sha256": "32e95e938ccb6ecf7e96e8be7a1eef233cc41572a566723608555abad6eb800e"
+    },
+    {
+      "path": "mods/SimaCraft-Runic-Portals-1.0.0+mc26.2.jar",
+      "size": 3260517,
+      "sha256": "d17bcf993f02a5a2c5276cd118ff55777c2c96b99c7e8c37ebec610fc9e54c2d"
+    },
+    {
+      "path": "mods/SimaCraft-Sawmill-1.0.0+mc26.2.jar",
+      "size": 1268450,
+      "sha256": "12a4c73c4b8dd5f6f21468a34b963520fe6799f94fc6c23e99c4e87ee256b5f0"
+    },
+    {
+      "path": "mods/SimaCraft-Scenic-Nature-1.0.0+mc26.2.jar",
+      "size": 2945903,
+      "sha256": "e38e5b571f2571d3b83b93ee4771e1ea86da299cf01dfbe066ad8f821deedece"
+    },
+    {
+      "path": "mods/SimaCraft-Shared-Skins-1.0.0+mc26.2.jar",
+      "size": 7872,
+      "sha256": "e719b730bf9ba6f76dcaaf5f6a36ca9170cd6632c6e7c6d75e9fa5e4bfa21ca2"
+    },
+    {
+      "path": "mods/SimaCraft-Sleep-Choice-1.0.0+mc26.2.jar",
+      "size": 40110,
+      "sha256": "ac3d3dca3f8804e5b2a25d5c310b512e8d45200791113c441483d319a121edb5"
+    },
+    {
+      "path": "mods/SimaCraft-Spawner-Tiers-1.0.0+mc26.2.jar",
+      "size": 30143,
+      "sha256": "f19da689500217775f685806705e737b7a509146a2ed7f97040f9f7f0c090740"
+    },
+    {
+      "path": "mods/SimaCraft-Swim-View-Compat-1.0.0+mc26.2.jar",
+      "size": 1608,
+      "sha256": "89bcf342a28750636a501c87cf7d4439b089577429bcbba49eaf95211d84dddb"
+    },
+    {
+      "path": "mods/SimaCraft-Thirst-Balance-1.0.0+mc26.2.jar",
+      "size": 4492,
+      "sha256": "964ef5319d43e741b43c5207aae1feedaa50120863ce24a35b3df69eb7b06742"
+    },
+    {
+      "path": "mods/SimaCraft-Vertical-Attachments-1.0.0+mc26.2.jar",
+      "size": 28281,
+      "sha256": "d62a5cb5c90022a6d03bfa370888ebb35ff6dd803db193140e7fcac359939f47"
+    },
+    {
+      "path": "mods/SimaCraft-Vine-Wind-1.0.4+mc26.2.jar",
+      "size": 39356,
+      "sha256": "f64c246b8a095781970aa26cc4a6792de00ea1bd6092141959274baf7e9e67d1"
+    },
+    {
+      "path": "mods/SimaCraft-Wing-Sync-1.0.0+mc26.2.jar",
+      "size": 8107,
+      "sha256": "5c33a811654d028bba7fd602ace324740f5d6a26c712a302cf3fcaf428acbb9f"
+    },
+    {
+      "path": "mods/Simi-Companion-Robot-1.1.1+mc26.2-STATION-REPLY-FIX.jar",
+      "size": 28059,
+      "sha256": "bcdb40a9ff6cc33762b10fceb21cac6199c3039380dc6adb2d224e914a8c928a"
+    },
+    {
+      "path": "mods/Sleepless-Knight-5.4.3-HELMET-ONLY-NO-FOG.jar",
+      "size": 6547459,
+      "sha256": "7c26f45d67955bc522b7f57087394584b41e50d1f5b965858ffbd5e844153e45"
+    },
+    {
+      "path": "mods/sliding-windows-1.3.3+mc26.2-WORKING-COZY-PARTICLES.jar",
+      "size": 323998,
+      "sha256": "fb9685703c4fde297f1e850f68b76b9c584f1cb4a4165835b4b5fbfcc04c66aa"
+    },
+    {
+      "path": "mods/sodium-fabric-0.9.1+mc26.2.jar",
+      "size": 1834384,
+      "sha256": "de406c7a0ca5e748dfbe44740278400882a44e3109e2584b243ec02d4003344b"
+    },
+    {
+      "path": "mods/VeinMiner-1.0.2+mc26.2-fabric-api-0.155.2.jar",
+      "size": 6390,
+      "sha256": "7c71b95f7335f4a9ee207f8668603c5a770a9ede99b1315a16375c733a163a6a"
+    },
+    {
+      "path": "mods/voicechat-fabric-2.6.22+26.2.jar",
+      "size": 5576838,
+      "sha256": "1b6a8c6c41d6d7edaa10543ac623a70b0c60f22f34567969b6999c345aa277b2"
+    },
+    {
+      "path": "mods/winged-horse-armor-1.8.1+mc26.2-SAFE-LANDING.jar",
+      "size": 64240,
+      "sha256": "f38e54123453ca381d33fb925e5d0ae92fe18ab4c7e74374738c06a2299fbe90"
+    },
+    {
+      "path": "mods/wooden-bucket-3d-1.2.1+mc26.2-v7-bottle-fill-fix.jar",
+      "size": 133228,
+      "sha256": "58d405f11829b5c093630a232d738788b959848292585ef69b38c4fa7928b5cc"
+    },
+    {
+      "path": "mods/wooden-watering-can-1.1.6-TINY-DROPLETS-mc26.2.jar",
+      "size": 129590,
+      "sha256": "3782e4918713efab4a24280974a3b1bd05fbb34158c90ae151fc56d7fd8f4044"
+    },
+    {
+      "path": "resourcepacks/Better-Leaves-9.5.zip",
+      "size": 1923769,
+      "sha256": "5480640cb2f7674da4f2897ebc48b29a436706614160f4d4d8ad0ead5150fea6"
+    },
+    {
+      "path": "shaderpacks/AerixiumSFA-PTGI-Shaders.zip",
+      "size": 15360994,
+      "sha256": "9d3eaa93e140bdc1e73f11c79854ba34b68e06d5b2c872ab6bd756487f29b451"
+    },
+    {
+      "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "size": 1791406,
+      "sha256": "f41db92acc585fe9ffe0cc124d6ecaea27cef9ded91129ebc2a8e60226947b2c"
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.8.1.zip",
+      "size": 546928,
+      "sha256": "bb89b1fc54687d4147a837fb2e3c3f7261a13bee51819761e9b6a91cb7915965"
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.8.1.zip.txt",
+      "size": 356,
+      "sha256": "bb72b42f8ee8adb06d70e77871776b2d534b1dc22b182f87cd37a307be0f66e9"
+    },
+    {
+      "path": "shaderpacks/CTMPOMFIX-Chocapic13-Shaders.zip",
+      "size": 3854238,
+      "sha256": "3edb189d163209a8833ac592c5e5d163e6c3818d325d60b75c624796865c61dd"
+    },
+    {
+      "path": "shaderpacks/Eveliteshader (2).zip",
+      "size": 1725771,
+      "sha256": "48e0b914a8ee89c59397c2fd77b6b9a75e01a635df4d6541fc61ec81fe5ae7dd"
+    },
+    {
+      "path": "shaderpacks/Hysteria-Shaders-Universal-v1.2.1.zip",
+      "size": 1578052,
+      "sha256": "cfad48537a3cbd7db219e29f07b24820c80322d5df656a9d087da5f8f9fc1df2"
+    },
+    {
+      "path": "shaderpacks/RealisticLite-Shaders.zip",
+      "size": 120576,
+      "sha256": "dab4a81a03320cf12ac7b2bb19589cbeab447852442678935bf01dfa3f095be5"
+    },
+    {
+      "path": "shaderpacks/VertaLuxV6.zip",
+      "size": 13138062,
+      "sha256": "c03cf35e1c5641963835fb43cf54ac930a50599f03d82436862ac454d47b9c0d"
+    }
+  ],
+  "notice": "SimaCraft — авторская сборка Каспер. Без письменного согласия автора нельзя перезаливать лаунчер, оформление, сборку целиком или выдавать изменённую сборку за официальную. Права и лицензии сторонних модов принадлежат их авторам и сохраняют собственные условия распространения.",
+  "launcher": {
+    "version": "0.2.6",
+    "path": "launcher/SimaCraft-Launcher.exe",
+    "size": 84080815,
+    "sha256": "c4a65e891a500d534f06207f77ee4b23f6999ac37ae9d4343f1e48e788e43077"
+  },
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "7429c1a14bc2690d",
+    "value": "0XHqBHj6hotOJMC7zovhJX/1eKdI49M8MeTrkbwMUetoHQM+QLjRf7sr/Bq4o5KnuVbGOZFclOZMpFPL06wfAA=="
+  }
+}
