@@ -1,0 +1,746 @@
+{
+  "schema": 2,
+  "name": "Sima 0.6",
+  "version": "0.6",
+  "createdAt": "2026-12-29T15:56:22.739Z",
+  "baseUrl": "./files/0.6/",
+  "minecraft": {
+    "version": "26.3",
+    "fabricLoader": "0.20.1",
+    "javaMajor": 25
+  },
+  "files": [
+    {
+      "path": "config/immersive_portals.json",
+      "size": 437,
+      "sha256": "33b6be4158900bce29ec5b7e0e6c88bbcb0eae9c7a9c6e519638b8d115ba9a2a"
+    },
+    {
+      "path": "config/sodium-mixins.properties",
+      "size": 258,
+      "sha256": "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+    },
+    {
+      "path": "config/sodium-options.json",
+      "size": 744,
+      "sha256": "14af2a72b9a5fd3aaad2296a71b024621f199127b7f301079e4d2453e05214bc"
+    },
+    {
+      "path": "mods/SimaCraft-Back-Slot-2.0.1+mc26.3.preview.jar",
+      "size": 39989,
+      "sha256": "03daadf52705e47d5f023b482cf95f35888e107f56abf285ea5336ea2483fcee"
+    },
+    {
+      "path": "mods/SimaCraft-Clear-1.0.0+mc26.3.jar",
+      "size": 6370,
+      "sha256": "51c513508444b4ccf2068f19edcedcf89dfc7e3d821f2ff8e3c57c543bd21f96"
+    },
+    {
+      "path": "mods/SimaCraft-Coat-1.0.0+mc26.3.jar",
+      "size": 130423,
+      "sha256": "5bb625218ca12db1fc580a1512f719b792b5c10e7e1614ad283a25b012337f40"
+    },
+    {
+      "path": "mods/SimaCraft-Collar-1.0.0+mc26.3.jar",
+      "size": 4454,
+      "sha256": "b2f913c61405da187d7b32b805303ffd76c0b34a72b454c188d51311d724f54b"
+    },
+    {
+      "path": "mods/SimaCraft-DogHome-1.0.0+mc26.3.jar",
+      "size": 2862433,
+      "sha256": "b26ac672ee9fe7c3dda7a79d4df61833f1fc0b509eafee57858010f3254dd57e"
+    },
+    {
+      "path": "mods/SimaCraft-DogKit-1.0.0+mc26.3.jar",
+      "size": 127086,
+      "sha256": "a69e22599f1b364a94243862b805ff666944ccbef6fc94374e09edf8e57a22e8"
+    },
+    {
+      "path": "mods/SimaCraft-Dogs-1.1.0+mc26.3.jar",
+      "size": 203820,
+      "sha256": "8983dc2ac687b1b50fa4a03cc06a4f709bce63f1102b3dc5b9fcd2c9b7efab59"
+    },
+    {
+      "path": "mods/SimaCraft-Gait-1.0.0+mc26.3.jar",
+      "size": 18993,
+      "sha256": "09c562714749a2284c3d3a0837ace1e31d828efc8b4d1c6de1413f08ddfd1fd9"
+    },
+    {
+      "path": "mods/SimaCraft-Gaze-1.0.0+mc26.3.jar",
+      "size": 7954,
+      "sha256": "1da31e80e8a05e6b22ebf838c87ac27fa95efb4b5b91aae1e504284e1fefded4"
+    },
+    {
+      "path": "mods/SimaCraft-Lambs-1.0.0+mc26.3.jar",
+      "size": 620034,
+      "sha256": "5cd502b36263dfef628e576fc13354d3d0310747b12c032d10efc234c7b1e811"
+    },
+    {
+      "path": "mods/SimaCraft-Leonardo-Cache-1.0.1+mc26.3.preview.jar",
+      "size": 4644,
+      "sha256": "77ff5be0dfbc22fe5d9ec1d3de1b6186deb99fdc2b74bcb87366867d765fc118"
+    },
+    {
+      "path": "mods/SimaCraft-Live-Placement-1.0.0+mc26.3.jar",
+      "size": 54282,
+      "sha256": "5fb141de843fd720a827a4fb520b333f65b17c57bb4ae4333c2f4e31fc124ee0"
+    },
+    {
+      "path": "mods/SimaCraft-Multi-Placement-1.0.0+mc26.3.jar",
+      "size": 14239,
+      "sha256": "e88a5633f9a6955391653b1f0fd6e4424ed9fb15dd77fe92ef5c3620bebde8f7"
+    },
+    {
+      "path": "mods/SimaCraft-Naps-1.0.0+mc26.3.jar",
+      "size": 18164,
+      "sha256": "1f30b538c1339c1b538bdade11281b6652028d08c62ba6c9f8a40c904260f3b7"
+    },
+    {
+      "path": "mods/SimaCraft-Packed-1.0.0+mc26.3.jar",
+      "size": 56389,
+      "sha256": "e0564b39b2b0f193a7305d93d796afa4af2a44ed1da6936252e503c1e1ab2240"
+    },
+    {
+      "path": "mods/SimaCraft-Passport-1.0.0+mc26.3.jar",
+      "size": 784241,
+      "sha256": "d1a6cdb40cb892b5a0d64b21d30ae51f38687575f3f5cd09c915d6d08870ab2e"
+    },
+    {
+      "path": "mods/SimaCraft-Pasture-1.0.0+mc26.3.jar",
+      "size": 134730,
+      "sha256": "da8d56b6c5914868e9321ea8c55e874b45248b7a833d9eca110896eb627618db"
+    },
+    {
+      "path": "mods/SimaCraft-Unified-1.0.0+mc26.3.jar",
+      "size": 358391,
+      "sha256": "1a58fab4ade24fcc61c7b695835fe9272f16e89ce511565e4eab51f418d81d8b"
+    },
+    {
+      "path": "mods/SimaCraft-Vine-Wind-1.0.4+mc26.3.jar",
+      "size": 39360,
+      "sha256": "bc0f99f8aa73ac39a93bac708d5808a7b4c490a295c358c304d6bd72c27cd055"
+    },
+    {
+      "path": "mods/SimaCraft-Wing-Sync-1.0.1+mc26.3.preview.jar",
+      "size": 42014,
+      "sha256": "e388cf31eaf8065fe9e5de4d224cc4224059e81c0f63b8d56813a4faed8f8f65"
+    },
+    {
+      "path": "mods/architectury-fabric-22.1.9.jar",
+      "size": 653704,
+      "sha256": "fc30b343557d4ea139a9a32e37c02d0fe57702cdae15f781dd5e5ff4a44ccfbe"
+    },
+    {
+      "path": "mods/autumn_maple_garland-mc26.3.jar",
+      "size": 18559,
+      "sha256": "a1d7eb567ae5416633c7dab4b960dd007603dd468a1551868ab1b3184e72093c"
+    },
+    {
+      "path": "mods/bathroom-mc26.3.jar",
+      "size": 2275646,
+      "sha256": "bc33a76d46b52fa1ed99edc84ddb43c2ab56d7223425c58a642ec6909e9fc4ea"
+    },
+    {
+      "path": "mods/better_riding-mc26.3.jar",
+      "size": 20929,
+      "sha256": "cbf2a263dd4adeebe56eabd2acfea606f6ad0629276e2a07b833e1cc189d7587"
+    },
+    {
+      "path": "mods/buried_finds-mc26.3.jar",
+      "size": 4827,
+      "sha256": "d712329a0662d673af30e03da15a0d163283efa3fd58123c79ce170cadc62581"
+    },
+    {
+      "path": "mods/campfire_comfort-mc26.3.jar",
+      "size": 14418,
+      "sha256": "ccf871abe2e638ecc5022285add88098ad19a50134b1b6da872acf658b6f422e"
+    },
+    {
+      "path": "mods/chicken_feathers-mc26.3.jar",
+      "size": 9656,
+      "sha256": "83cfbd77ec55ad4657b93c409886e54af0a8754e8dd2c75b10ee96be06e24b40"
+    },
+    {
+      "path": "mods/chromaticvoid-mc26.3.jar",
+      "size": 33600,
+      "sha256": "0451a899f589f03073097306994f57f3d5cc321191977fe0fb436952b7e5f70b"
+    },
+    {
+      "path": "mods/chunkanchor-mc26.3.jar",
+      "size": 11259,
+      "sha256": "d2361a3e23b02a0e95696c41246402b705a710147b10227af58fd21d2e11f0ea"
+    },
+    {
+      "path": "mods/cozy_apiary-mc26.3.jar",
+      "size": 203636,
+      "sha256": "b094e34322f44373752eb5817a9c90c78302f11a63ba24848a4c65208714ae00"
+    },
+    {
+      "path": "mods/cozy_music_deco-mc26.3.jar",
+      "size": 4950080,
+      "sha256": "48e3b6a29390170784786110f896a2f9597c5a84831dfbb56927b1ac5b68425a"
+    },
+    {
+      "path": "mods/cozyfridge-mc26.3.jar",
+      "size": 658116,
+      "sha256": "3f42c0ebe59504ee4815ff29d2c87de041f010192332401b817345e4194ed97a"
+    },
+    {
+      "path": "mods/cozylights-mc26.3.jar",
+      "size": 191509,
+      "sha256": "4ad98b2119afd567b7b8355654657d547a7f10a082bf71313e895c2e98cf3953"
+    },
+    {
+      "path": "mods/cozypaintings-mc26.3.jar",
+      "size": 3246484,
+      "sha256": "a3ce38024b7db0794f25abbc573ec07c6d568c979a7fe52055913a66ac4acec2"
+    },
+    {
+      "path": "mods/cozystorage-mc26.3.jar",
+      "size": 260126,
+      "sha256": "5412444486c28b6dd434b557bc31d6378b9cc9a2255ed71f333b3b76dec58822"
+    },
+    {
+      "path": "mods/cozystoves-mc26.3.jar",
+      "size": 3466802,
+      "sha256": "c025ef316ccd09b148a6064d0de5ea9997e978269e65420c568f61c4497b5c6f"
+    },
+    {
+      "path": "mods/cozywallpapers-mc26.3.jar",
+      "size": 24318955,
+      "sha256": "dbf9650985484f884d9e2e1b06248669b3095187ae9250e9790cda494049e82e"
+    },
+    {
+      "path": "mods/daycounter-mc26.3.jar",
+      "size": 6093,
+      "sha256": "a9839236d28b55000e41c41173233188b87af80610783f2debcffe4fbe4c7980"
+    },
+    {
+      "path": "mods/fabric-api-0.170.0+26.3.jar",
+      "size": 1838256,
+      "sha256": "b09d2387498d66f1abaf68a88ad7d26e9f59d2a3eb75e6f7c4cd25b4972ce63b"
+    },
+    {
+      "path": "mods/floodcleaner-mc26.3.jar",
+      "size": 11216,
+      "sha256": "fe87775e89f974cfe20322aae23af7e56ea5e78ec04626befe34b47433b1b228"
+    },
+    {
+      "path": "mods/iris-fabric-1.11.7+mc26.3.jar",
+      "size": 2850938,
+      "sha256": "83ab4d3013dd56ac05ae503a2f596968911001c4ef3d82c59c5c79e64c34dd98"
+    },
+    {
+      "path": "mods/jei-26.3-fabric-31.24.0.132.jar",
+      "size": 7142239,
+      "sha256": "6612199c35b0b195829f36814b209a749fe55047a4329fb7b4cf121927138f12"
+    },
+    {
+      "path": "mods/kasper_diagonal_fences-mc26.3.jar",
+      "size": 28938,
+      "sha256": "93abf8a7178d05fbf7b874e0aeca9bd1354685ae4943a97142e781071cbc99ad"
+    },
+    {
+      "path": "mods/kasper_offline_skin-mc26.3.jar",
+      "size": 6365,
+      "sha256": "c55f4433eb22a240a57f684d2f80c65aa33c960c3ab9c335fa6ca47054d4d5a7"
+    },
+    {
+      "path": "mods/kasper_player_fence_jump-mc26.3.jar",
+      "size": 48297,
+      "sha256": "e53e438c7b4fd554cf3ed32ce08787a1ca174b21a0a4efc14cc7d4a44060a69d"
+    },
+    {
+      "path": "mods/kaspers_bears-mc26.3.jar",
+      "size": 56660,
+      "sha256": "c3c09004fe7c963285e4908e91ea1479ac46db697000b0127bdd09763e0f6d2d"
+    },
+    {
+      "path": "mods/kaspers_seasons-mc26.3.jar",
+      "size": 215905,
+      "sha256": "5fa4435f70593a00659d33ffbef0b1e92a75b4aa527996d505a3c6248edb629a"
+    },
+    {
+      "path": "mods/kaspers_temperature-mc26.3.jar",
+      "size": 53076,
+      "sha256": "0c84c922b6d02ebf1be03a04f0663ccd3b2a80363cd9a1266c66dc6021901726"
+    },
+    {
+      "path": "mods/kaspers_vanilla_bricks_texture-mc26.3.jar",
+      "size": 669076,
+      "sha256": "fbaf8027496505647ee073df7dbfafad8abbe6b315ec33424a9ebb44609de18e"
+    },
+    {
+      "path": "mods/kaspersbookshelf-mc26.3.jar",
+      "size": 20085835,
+      "sha256": "9e92b0ae28a3ac7b5d05be7bc59327d320b1495d3ebbf2de946b451268f6475c"
+    },
+    {
+      "path": "mods/kasperthirst-mc26.3.jar",
+      "size": 18587,
+      "sha256": "a7dccfa1ba652da3f0255846a4d09a4763a6ac93e202e3e27de33bccab7da504"
+    },
+    {
+      "path": "mods/kitchencabinets-mc26.3.jar",
+      "size": 1661875,
+      "sha256": "e14dd95bdba622e468768b7710b9fd657df1ef30fbbb9cb075c97411fbb6007e"
+    },
+    {
+      "path": "mods/knitted_comfort-mc26.3.jar",
+      "size": 31383,
+      "sha256": "7bfaf05c34632859cf856842fe1e662ebb3aafdaed584592ae1461ae3cc37b41"
+    },
+    {
+      "path": "mods/korean_windows-mc26.3.jar",
+      "size": 329461,
+      "sha256": "372266fd3492ba7ba766babdf1b0472c0c19abbad27ec12241c4835bdd8721fe"
+    },
+    {
+      "path": "mods/leonardo-gear-1.3.14+mc26.3.preview.jar",
+      "size": 192209,
+      "sha256": "44c18e0093437b55d77dda7a2a166348f308fea92ad9f41cf70534b16fd7167a"
+    },
+    {
+      "path": "mods/luxeheadphones-mc26.3.jar",
+      "size": 101728250,
+      "sha256": "00153eb7e1a8c040252456b7b88c5e15f130218a1885b1df47b50d07d9f05c79"
+    },
+    {
+      "path": "mods/luxeradio-mc26.3.jar",
+      "size": 59574940,
+      "sha256": "13a99406e919379a7f8beb1d381d168935d7934b80aa86f59187a49f7dc9b772"
+    },
+    {
+      "path": "mods/mezz_config-26.3-fabric-0.7.6.jar",
+      "size": 390536,
+      "sha256": "e2000edde218440568ea913cefda165cbed1c6fe6a799b2ab37f0a31b1196f6a"
+    },
+    {
+      "path": "mods/potion_decor_3d-mc26.3.jar",
+      "size": 470845,
+      "sha256": "7d40631f6d8d36dc337ed95c7d606bf08d6161d953ef0cb4d46187f575550a48"
+    },
+    {
+      "path": "mods/pumpkin_pie_placeable-mc26.3.jar",
+      "size": 17176,
+      "sha256": "ffec611a44ca6911d088cfb125155abc62da259998549da843d1089ccc88aa08"
+    },
+    {
+      "path": "mods/ranch_troughs-mc26.3.jar",
+      "size": 411992,
+      "sha256": "ce70932a53948ab80522a353f82ade3f4ce7cc0fe94ddb8e787d7f5c915498e0"
+    },
+    {
+      "path": "mods/ranchworkstations-mc26.3.jar",
+      "size": 64155,
+      "sha256": "bafaa768b07337f036aeceb5baf019b421c62051f20ddbaad0d3fcdfad8af27a"
+    },
+    {
+      "path": "mods/randomdrills-mc26.3.jar",
+      "size": 130976,
+      "sha256": "cd0d39b552e3d7549d6bcd507ddf96f47a6a10b901dc60cfe0b2dcdc5205ada9"
+    },
+    {
+      "path": "mods/realistic_tree_feller-mc26.3.jar",
+      "size": 22333,
+      "sha256": "fe041118e505056020a362f14ff945f0e6eec12de300c35cd8b1c5f22c7974ca"
+    },
+    {
+      "path": "mods/realistic_worldgen-mc26.3.jar",
+      "size": 98039,
+      "sha256": "d50f37040c43641b27d5ca57f08d5621b3cf02dd79c0686b5dea00c120b8715c"
+    },
+    {
+      "path": "mods/rottenflesh_leather-mc26.3.jar",
+      "size": 1954,
+      "sha256": "16725951af4eab57e14df3b2f6e113898bbac884b1552c85fe277000a075e2f1"
+    },
+    {
+      "path": "mods/runicportals-mc26.3.jar",
+      "size": 3257363,
+      "sha256": "ba3fcf522bc197b8c2ecb4163087c14f1ca2096d336be1114fd14dcf48d06f19"
+    },
+    {
+      "path": "mods/seamlessportals-fabric-1.0.0.jar",
+      "size": 4720911,
+      "sha256": "233bdf4c0cd20cd35e74524fdee4d5554e6f96c6cddba6cdc2c780f07b089bc4"
+    },
+    {
+      "path": "mods/simacraft_ambient_details-mc26.3.jar",
+      "size": 32961,
+      "sha256": "f9d9b6dce7f58aefb325123bc52c5801a02f9cce4a41c8034936accbc10fa500"
+    },
+    {
+      "path": "mods/simacraft_architecture-mc26.3.jar",
+      "size": 20827014,
+      "sha256": "094e5840ecf2749b1540020efe1f26e4ca2161605527c8cfa097507bf08d179f"
+    },
+    {
+      "path": "mods/simacraft_art-mc26.3.jar",
+      "size": 184039,
+      "sha256": "7726edf2b943d529291c9cc70707bb6e5c90048ac56b2ba14e510ade49bb43d1"
+    },
+    {
+      "path": "mods/simacraft_atmospheric_audio-mc26.3.jar",
+      "size": 5583373,
+      "sha256": "a9009655320bfb4d12b31dcaf8ed8dff08a92c38f3f98f97b5ebcd5f42bca9ed"
+    },
+    {
+      "path": "mods/simacraft_attachments-mc26.3.jar",
+      "size": 29057,
+      "sha256": "33ecdbf1871ba4e35be5829e0daa8c705fe1d9cc2424b8f74c9c3490686ce463"
+    },
+    {
+      "path": "mods/simacraft_bearkin-mc26.3.jar",
+      "size": 2128961,
+      "sha256": "6db1a5f3c9580d7d6eb51ee90aa5e9d8e1f7725e2acd6416459b78ede11690ef"
+    },
+    {
+      "path": "mods/simacraft_bedroom-mc26.3.jar",
+      "size": 3867147,
+      "sha256": "9d3d0a1d71a0371e9affe6edf592dd6707fe2adffa7e036f545a43ee796e5fb6"
+    },
+    {
+      "path": "mods/simacraft_bunnyhop-mc26.3.jar",
+      "size": 18319,
+      "sha256": "09b498ebbaed17e16f0a738f5ccfff09789dcf26b383f0b436151c05d507557e"
+    },
+    {
+      "path": "mods/simacraft_campfire_guard-mc26.3.jar",
+      "size": 11138,
+      "sha256": "16f5520420ce6b13dc3a60aa136d595312949b12936d604406552bdb7f6db706"
+    },
+    {
+      "path": "mods/simacraft_catalog-mc26.3.jar",
+      "size": 27363,
+      "sha256": "d5319cad81eab9acdf426c46fc98104ae30fb2a3e1c9001482e5695d204b583c"
+    },
+    {
+      "path": "mods/simacraft_cats-mc26.3.jar",
+      "size": 193685,
+      "sha256": "35341cb8264190091ebf043cecd914ecc3a80bedcfd87380c6dce9b2865643e7"
+    },
+    {
+      "path": "mods/simacraft_chamber-mc26.3.jar",
+      "size": 2408550,
+      "sha256": "df41ed821417d0a25d6493c5f86d79ba8a118c68b45b6965730137da359146a2"
+    },
+    {
+      "path": "mods/simacraft_connected_beds-mc26.3.jar",
+      "size": 49717,
+      "sha256": "db4442e6160ebb271420f9d29f55169c07ac2eae28a7f5763e0139a8967141d0"
+    },
+    {
+      "path": "mods/simacraft_curtain_patterns-mc26.3.jar",
+      "size": 60630,
+      "sha256": "71214b990e1d77e6e189320c63f7694b8059d9c5e3dde16459dffd71517744ec"
+    },
+    {
+      "path": "mods/simacraft_curtains-mc26.3.jar",
+      "size": 118314,
+      "sha256": "709d06cdee497385e722fc917d4dc82a35f5a6954eb17b9a3b35ed6815855968"
+    },
+    {
+      "path": "mods/simacraft_explored_map-mc26.3.jar",
+      "size": 29674,
+      "sha256": "e0ebc52dfe32a6289a10729e3d6fd33e9803ec4ca524faafb62215b5412c06ba"
+    },
+    {
+      "path": "mods/simacraft_free_placement-mc26.3.jar",
+      "size": 26063,
+      "sha256": "9623156a4fbd0c8303b194a0a115c835b4212364ee3fcb8a2beb01d42b30c18e"
+    },
+    {
+      "path": "mods/simacraft_fresh_world_start-mc26.3.jar",
+      "size": 4191,
+      "sha256": "57cd216ac8921b9eab72651ee45b175f0ce78497c2f1ee0c98ca56b56d392e8b"
+    },
+    {
+      "path": "mods/simacraft_herbarium-mc26.3.jar",
+      "size": 4125202,
+      "sha256": "d366c6fcb377cda65fbef9ced9feb6bad87d4bf1485f53f87af4a5c55139ea3f"
+    },
+    {
+      "path": "mods/simacraft_homedetails-mc26.3.jar",
+      "size": 352087,
+      "sha256": "aba11cca75179897d2a875b180deaa6540ad004cc7fc0791846f4f1583128127"
+    },
+    {
+      "path": "mods/simacraft_horses-mc26.3.jar",
+      "size": 484654,
+      "sha256": "a83afc30fe44caaec0db1355cd03076ab4e1d6fa03ffd3c435722831941fc248"
+    },
+    {
+      "path": "mods/simacraft_industrial_vent-mc26.3.jar",
+      "size": 37256,
+      "sha256": "63e5e5cddc1f27e6c1aa12f9d7cbc60483ee432c201803dee1c819930e619475"
+    },
+    {
+      "path": "mods/simacraft_mana-mc26.3.jar",
+      "size": 510593,
+      "sha256": "c7d363bb03ce6b08b962291f6172a155351b56b5e5a86dee2cd2a1a117aae4d6"
+    },
+    {
+      "path": "mods/simacraft_masonry-mc26.3.jar",
+      "size": 2283185,
+      "sha256": "86145f192cacd58c770a3d7810ba3bf6e2a5a33b7b5918bbebf4aaaf02a7e78b"
+    },
+    {
+      "path": "mods/simacraft_mirrors-mc26.3.jar",
+      "size": 572684,
+      "sha256": "82691f26bdb625bca9884027d389686a96626d09358d9042b7937dea8a6decbf"
+    },
+    {
+      "path": "mods/simacraft_mob_carrier-mc26.3.jar",
+      "size": 20982,
+      "sha256": "43baab8d214d782eddef64143ec32a6aa55de1a955f726931268bdc970ca5533"
+    },
+    {
+      "path": "mods/simacraft_nature-mc26.3.jar",
+      "size": 6603734,
+      "sha256": "0f4d56864aad5dec313bf1bdfcc79ce49e00f89bbcd5f9a0bd01d67ee3c4354e"
+    },
+    {
+      "path": "mods/simacraft_pantry-mc26.3.jar",
+      "size": 1050596,
+      "sha256": "9af9cdea7f0d47d964146e09c70a385d22de5aaaeb19e906561fd845e6be92cb"
+    },
+    {
+      "path": "mods/simacraft_path_support-mc26.3.jar",
+      "size": 3598,
+      "sha256": "610627c80884b3c0b2f3c5f467809e6e516dec31c04265270b0d6ef8325e87fb"
+    },
+    {
+      "path": "mods/simacraft_performance-mc26.3.jar",
+      "size": 10615,
+      "sha256": "9f83354a7eb02577aafd2de19cf136762938a3d79110eadee3d79885681d799b"
+    },
+    {
+      "path": "mods/simacraft_photography-mc26.3.jar",
+      "size": 163500,
+      "sha256": "dbcf52508f1dd44d20832e52abb8534adc684e946081b0c8bd96a97fba53aa9a"
+    },
+    {
+      "path": "mods/simacraft_pigs-mc26.3.jar",
+      "size": 315331,
+      "sha256": "cb3a3594046d18548695d31b1316254a3fa983a9e1b76d7c1f26589caa2e6b30"
+    },
+    {
+      "path": "mods/simacraft_poultry-mc26.3.jar",
+      "size": 239007,
+      "sha256": "44cda7b5b50d46bd3851aa0e542eaf6e9f99d9da6b1aadc8799b5bf14ce05c9c"
+    },
+    {
+      "path": "mods/simacraft_radio_jazz-mc26.3.jar",
+      "size": 5191007,
+      "sha256": "eecaca0cc476c2ccddbd30071c8470874000a124e136b609169436f924037e6e"
+    },
+    {
+      "path": "mods/simacraft_radio_sync-mc26.3.jar",
+      "size": 32477,
+      "sha256": "d44be2d6377f4196fdd019b5ae9e829f15ead015ddf9ed5d5bae10bc09bb8d57"
+    },
+    {
+      "path": "mods/simacraft_recycling-mc26.3.jar",
+      "size": 29107,
+      "sha256": "c777d30a604115d83a1fa9881f8188932ac7df17e73b8f0fa5c412c60f1b876e"
+    },
+    {
+      "path": "mods/simacraft_rugs-mc26.3.jar",
+      "size": 480620,
+      "sha256": "c80f5cf3aa50084b5e457777bdd53f6340ab4d3c2d272c7e419c0937ba2b3dc6"
+    },
+    {
+      "path": "mods/simacraft_salon-mc26.3.jar",
+      "size": 3213648,
+      "sha256": "9f84ee73ec73bc5b7c6a4b8f7e9378323683ede163df4fd65727c52d12e4ed3b"
+    },
+    {
+      "path": "mods/simacraft_salon_decor-mc26.3.jar",
+      "size": 4971339,
+      "sha256": "17db1aebff9191489e5682c274f136ca6b4aebfdb54a3a49ceeb631f18f2106b"
+    },
+    {
+      "path": "mods/simacraft_sash-mc26.3.jar",
+      "size": 139307,
+      "sha256": "f02c6324417daaad86f2a40119997764f2b2e64731300791061fb11b88f5e0bb"
+    },
+    {
+      "path": "mods/simacraft_sawmill-mc26.3.jar",
+      "size": 1251745,
+      "sha256": "d9a91a20e766a92d1288b81a4f848bac7590de38daba13c076723b24465929ee"
+    },
+    {
+      "path": "mods/simacraft_shapes-mc26.3.jar",
+      "size": 1287184,
+      "sha256": "52e4543d5e3823639772ea3125b6879b47e128513bd7c4b724514bc7a7207d9d"
+    },
+    {
+      "path": "mods/simacraft_shared_skins-mc26.3.jar",
+      "size": 4431,
+      "sha256": "a6b95d98d00cdbc6dd0ab30d3efd0bc52e79bdaecd8ce75917df90cf331cc97e"
+    },
+    {
+      "path": "mods/simacraft_sleds-mc26.3.jar",
+      "size": 1276201,
+      "sha256": "310c40b5c44af1848ebd9f0ba6d1827f25ee52f0bf2946ca3f390eccd993b5c3"
+    },
+    {
+      "path": "mods/simacraft_sleep-mc26.3.jar",
+      "size": 4831141,
+      "sha256": "58c29dce99deba6802e1d8c5669202f09048daae10571c997638b304347ead13"
+    },
+    {
+      "path": "mods/simacraft_snowball-mc26.3.jar",
+      "size": 191249,
+      "sha256": "a34fb8c6e8c2efaf65e647575cbc1b0cde3ff7a247e2e8a812b201a1ba5797fe"
+    },
+    {
+      "path": "mods/simacraft_spawners-mc26.3.jar",
+      "size": 31749,
+      "sha256": "18c4a8b01ce931ba2829c3c422d59c84164960820d2a6345462cbec8e8079b75"
+    },
+    {
+      "path": "mods/simacraft_swim_view_compat-mc26.3.jar",
+      "size": 23483,
+      "sha256": "1548338e1e8919640e286ac5bd651a6a6aaabb73dccc6975963648548f39edea"
+    },
+    {
+      "path": "mods/simacraft_tableware-mc26.3.jar",
+      "size": 146929,
+      "sha256": "29cbf81434b5b5503a6ceb41f1635dc234954b0b8837a0d13035ef21d333e6c9"
+    },
+    {
+      "path": "mods/simacraft_thirst_balance-mc26.3.jar",
+      "size": 4570,
+      "sha256": "754af43702c9aa25cb9af117bc3ba1bfa7240469142009fb3ce572f62c7096e4"
+    },
+    {
+      "path": "mods/simacraft_threads-mc26.3.jar",
+      "size": 4179891,
+      "sha256": "196b55d8262f99cc4a66bd0e98b067e6b634a0775bb7392864d047461a482b48"
+    },
+    {
+      "path": "mods/simacraft_upholstery-mc26.3.jar",
+      "size": 1262421,
+      "sha256": "bca87ef61343be9c2c487fb77d9ec6321ae3589f679fffb89fb26b1f0c2d62e7"
+    },
+    {
+      "path": "mods/simacraft_vinyl-mc26.3.jar",
+      "size": 11556153,
+      "sha256": "a95bf57a96f8d000e4dd6616fdc37de54b7ff0b9edacd457abf56ed602950209"
+    },
+    {
+      "path": "mods/simacraft_windows-mc26.3.jar",
+      "size": 24211764,
+      "sha256": "82d80f7bc4015da035db90da2de953509722e3c818a2b82b15edf234f839be5d"
+    },
+    {
+      "path": "mods/simacraft_winterfest-mc26.3.jar",
+      "size": 3711863,
+      "sha256": "31157c35abae1c102df7280d3668b396c3869144caeb2ccadca33ea73e330e33"
+    },
+    {
+      "path": "mods/simi_robot-mc26.3.jar",
+      "size": 28553,
+      "sha256": "79e104106942a0ef71db1dea4cb3225d3cebdb88c009297b2bb1bce830146aec"
+    },
+    {
+      "path": "mods/sleepless_knight-mc26.3.jar",
+      "size": 6553536,
+      "sha256": "0d9fe4caef54f4f68b7d03b87c79a6ee277ff875bfe548b3308cf74bf932d3bc"
+    },
+    {
+      "path": "mods/sodium-fabric-0.9.2+mc26.3.jar",
+      "size": 1908068,
+      "sha256": "87a5bb39f7e6e41106e77f122f82fc93f9d3bc0b6ebcb746b314172a446a287a"
+    },
+    {
+      "path": "mods/veinminer-mc26.3.jar",
+      "size": 6429,
+      "sha256": "a1ac0530ca251a7d1398af36c95b4e4723bb32631903d93a690f9c741c377774"
+    },
+    {
+      "path": "mods/voicechat-fabric-2.6.28+26.3.jar",
+      "size": 5611486,
+      "sha256": "845938b6b9d6c73ecd97252fce303e1b30a883cee0fd1634681cff5a21c146f2"
+    },
+    {
+      "path": "mods/winged_horse_armor-mc26.3.jar",
+      "size": 65843,
+      "sha256": "f44b4afa4f2cfff7a98b16be6899d535f2ddf7db24b9e1417552b77b385b8494"
+    },
+    {
+      "path": "mods/wooden_bucket-mc26.3.jar",
+      "size": 131162,
+      "sha256": "0c68a854d49527f65df4e01f761de2c2f1f0f45b791fe8c1dffe1e4ac281ef84"
+    },
+    {
+      "path": "mods/wooden_watering_can-mc26.3.jar",
+      "size": 131339,
+      "sha256": "3e1601fe00b9254705be4f79f6cc67ae104d06b82020b00bdbe01e43c3edb008"
+    },
+    {
+      "path": "resourcepacks/Better-Leaves-9.5.zip",
+      "size": 1923769,
+      "sha256": "5480640cb2f7674da4f2897ebc48b29a436706614160f4d4d8ad0ead5150fea6"
+    },
+    {
+      "path": "shaderpacks/AerixiumSFA-PTGI-Shaders.zip",
+      "size": 15360994,
+      "sha256": "9d3eaa93e140bdc1e73f11c79854ba34b68e06d5b2c872ab6bd756487f29b451"
+    },
+    {
+      "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "size": 1791406,
+      "sha256": "f41db92acc585fe9ffe0cc124d6ecaea27cef9ded91129ebc2a8e60226947b2c"
+    },
+    {
+      "path": "shaderpacks/CTMPOMFIX-Chocapic13-Shaders.zip",
+      "size": 3854238,
+      "sha256": "3edb189d163209a8833ac592c5e5d163e6c3818d325d60b75c624796865c61dd"
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.8.1.zip",
+      "size": 546928,
+      "sha256": "bb89b1fc54687d4147a837fb2e3c3f7261a13bee51819761e9b6a91cb7915965"
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.8.1.zip.txt",
+      "size": 356,
+      "sha256": "bb72b42f8ee8adb06d70e77871776b2d534b1dc22b182f87cd37a307be0f66e9"
+    },
+    {
+      "path": "shaderpacks/Eveliteshader (2).zip",
+      "size": 1725771,
+      "sha256": "48e0b914a8ee89c59397c2fd77b6b9a75e01a635df4d6541fc61ec81fe5ae7dd"
+    },
+    {
+      "path": "shaderpacks/Hysteria-Shaders-Universal-v1.2.1.zip",
+      "size": 1578052,
+      "sha256": "cfad48537a3cbd7db219e29f07b24820c80322d5df656a9d087da5f8f9fc1df2"
+    },
+    {
+      "path": "shaderpacks/RealisticLite-Shaders.zip",
+      "size": 120576,
+      "sha256": "dab4a81a03320cf12ac7b2bb19589cbeab447852442678935bf01dfa3f095be5"
+    },
+    {
+      "path": "shaderpacks/VertaLuxV6.zip",
+      "size": 13138062,
+      "sha256": "c03cf35e1c5641963835fb43cf54ac930a50599f03d82436862ac454d47b9c0d"
+    }
+  ],
+  "notice": "SimaCraft — авторская сборка Каспер. Без письменного согласия автора нельзя перезаливать лаунчер, оформление, сборку целиком или выдавать изменённую сборку за официальную. Права и лицензии сторонних модов принадлежат их авторам и сохраняют собственные условия распространения.",
+  "launcher": {
+    "version": "0.2.8",
+    "path": "launcher/SimaCraft-Launcher.exe",
+    "size": 93357117,
+    "sha256": "9fe8f7d1ce211bb5878395f92470eab5678ec1dd69112a2cf8dca2f335295ff5"
+  },
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "7429c1a14bc2690d",
+    "value": "dUbSRsDDTdSS3Vf46dDj46lo7DZytS9a4xv13vL/kQ8WSTClnB266VugNznX9PCr5dZJ2Gm/FI16CRUodCe0Bg=="
+  }
+}
