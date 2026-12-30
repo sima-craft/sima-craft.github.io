@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "name": "Sima 0.6",
-  "version": "0.6",
-  "createdAt": "2026-12-29T15:56:22.739Z",
+  "name": "Sima 0.7",
+  "version": "0.7",
+  "createdAt": "2026-12-30T13:10:16.933Z",
   "baseUrl": "./files/0.6/",
   "minecraft": {
     "version": "26.3",
@@ -111,6 +111,11 @@
       "sha256": "da8d56b6c5914868e9321ea8c55e874b45248b7a833d9eca110896eb627618db"
     },
     {
+      "path": "mods/SimaCraft-Transfer-26.3.jar",
+      "size": 2082274,
+      "sha256": "21ba8f4b05cd233dd7f056cbe4abd22b8d3cf1806b78fc28b590a6cbaab75611"
+    },
+    {
       "path": "mods/SimaCraft-Unified-1.0.0+mc26.3.jar",
       "size": 358391,
       "sha256": "1a58fab4ade24fcc61c7b695835fe9272f16e89ce511565e4eab51f418d81d8b"
@@ -119,6 +124,11 @@
       "path": "mods/SimaCraft-Vine-Wind-1.0.4+mc26.3.jar",
       "size": 39360,
       "sha256": "bc0f99f8aa73ac39a93bac708d5808a7b4c490a295c358c304d6bd72c27cd055"
+    },
+    {
+      "path": "mods/SimaCraft-Voice-26.3.jar",
+      "size": 64459,
+      "sha256": "a7700bed589213f2627f045e3588b9d935f952ece59cb7554209d718c28e9e35"
     },
     {
       "path": "mods/SimaCraft-Wing-Sync-1.0.1+mc26.3.preview.jar",
@@ -257,8 +267,8 @@
     },
     {
       "path": "mods/kaspers_seasons-mc26.3.jar",
-      "size": 215905,
-      "sha256": "5fa4435f70593a00659d33ffbef0b1e92a75b4aa527996d505a3c6248edb629a"
+      "size": 215648,
+      "sha256": "2d04c039627a13913842759e3f6d55f4215d15448fec976e5cc6b17a294c1547"
     },
     {
       "path": "mods/kaspers_temperature-mc26.3.jar",
@@ -366,6 +376,11 @@
       "sha256": "233bdf4c0cd20cd35e74524fdee4d5554e6f96c6cddba6cdc2c780f07b089bc4"
     },
     {
+      "path": "mods/sima-arbor.jar",
+      "size": 59147,
+      "sha256": "a531379f7b8d27988336c28ec6ee6f5e096c8864edcb336b4adcc428cb2d3f39"
+    },
+    {
       "path": "mods/simacraft_ambient_details-mc26.3.jar",
       "size": 32961,
       "sha256": "f9d9b6dce7f58aefb325123bc52c5801a02f9cce4a41c8034936accbc10fa500"
@@ -379,6 +394,11 @@
       "path": "mods/simacraft_art-mc26.3.jar",
       "size": 184039,
       "sha256": "7726edf2b943d529291c9cc70707bb6e5c90048ac56b2ba14e510ade49bb43d1"
+    },
+    {
+      "path": "mods/simacraft_atmosphere-mc26.3.jar",
+      "size": 128381,
+      "sha256": "aaca9cf4a642b7877ba280e086dedb2ce1b2b5f6183dcacc221f18bbc31444df"
     },
     {
       "path": "mods/simacraft_atmospheric_audio-mc26.3.jar",
@@ -412,8 +432,8 @@
     },
     {
       "path": "mods/simacraft_catalog-mc26.3.jar",
-      "size": 27363,
-      "sha256": "d5319cad81eab9acdf426c46fc98104ae30fb2a3e1c9001482e5695d204b583c"
+      "size": 40519,
+      "sha256": "5ce62e7441f36dddb4333f7f5d7d94d95590a35c06a5238d87908ce1139d9f49"
     },
     {
       "path": "mods/simacraft_cats-mc26.3.jar",
@@ -444,6 +464,11 @@
       "path": "mods/simacraft_explored_map-mc26.3.jar",
       "size": 29674,
       "sha256": "e0ebc52dfe32a6289a10729e3d6fd33e9803ec4ca524faafb62215b5412c06ba"
+    },
+    {
+      "path": "mods/simacraft_foxes-mc26.3.jar",
+      "size": 108846,
+      "sha256": "88a5da36aebb6de9d51da3b3cb467988a9458144c1b2ccd7e8a1b93169fe5682"
     },
     {
       "path": "mods/simacraft_free_placement-mc26.3.jar",
@@ -497,8 +522,8 @@
     },
     {
       "path": "mods/simacraft_nature-mc26.3.jar",
-      "size": 6603734,
-      "sha256": "0f4d56864aad5dec313bf1bdfcc79ce49e00f89bbcd5f9a0bd01d67ee3c4354e"
+      "size": 6652739,
+      "sha256": "e246cf710ec28f98bd8051b0e2aaef71a9a83a745c2229871e050ece7774c3a9"
     },
     {
       "path": "mods/simacraft_pantry-mc26.3.jar",
@@ -626,6 +651,11 @@
       "sha256": "bca87ef61343be9c2c487fb77d9ec6321ae3589f679fffb89fb26b1f0c2d62e7"
     },
     {
+      "path": "mods/simacraft_villagers-mc26.3.jar",
+      "size": 5747304,
+      "sha256": "0aab2881c6f22be4752028793cde3f01474374cf4eac0443cb1c7074e425a254"
+    },
+    {
       "path": "mods/simacraft_vinyl-mc26.3.jar",
       "size": 11556153,
       "sha256": "a95bf57a96f8d000e4dd6616fdc37de54b7ff0b9edacd457abf56ed602950209"
@@ -637,8 +667,8 @@
     },
     {
       "path": "mods/simacraft_winterfest-mc26.3.jar",
-      "size": 3711863,
-      "sha256": "31157c35abae1c102df7280d3668b396c3869144caeb2ccadca33ea73e330e33"
+      "size": 4133670,
+      "sha256": "69d6f3e0e70f8c73cbedf1126d57e2ea9c3f8e6ceb14999e7f43ffd0ffa64049"
     },
     {
       "path": "mods/simi_robot-mc26.3.jar",
@@ -684,6 +714,11 @@
       "path": "resourcepacks/Better-Leaves-9.5.zip",
       "size": 1923769,
       "sha256": "5480640cb2f7674da4f2897ebc48b29a436706614160f4d4d8ad0ead5150fea6"
+    },
+    {
+      "path": "resourcepacks/Flora.zip",
+      "size": 2273586,
+      "sha256": "af14f17a2bd2b01451a3f0fc595b76ef28ec351ae675eb3475a6023312cbcfea"
     },
     {
       "path": "shaderpacks/AerixiumSFA-PTGI-Shaders.zip",
@@ -733,14 +768,14 @@
   ],
   "notice": "SimaCraft — авторская сборка Каспер. Без письменного согласия автора нельзя перезаливать лаунчер, оформление, сборку целиком или выдавать изменённую сборку за официальную. Права и лицензии сторонних модов принадлежат их авторам и сохраняют собственные условия распространения.",
   "launcher": {
-    "version": "0.2.8",
+    "version": "0.2.9",
     "path": "launcher/SimaCraft-Launcher.exe",
-    "size": 93357117,
-    "sha256": "9fe8f7d1ce211bb5878395f92470eab5678ec1dd69112a2cf8dca2f335295ff5"
+    "size": 93357292,
+    "sha256": "99835d7fd43e2f135ba044c896a16c36c2a80ffc57c3183877940c3805b81c42"
   },
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "7429c1a14bc2690d",
-    "value": "dUbSRsDDTdSS3Vf46dDj46lo7DZytS9a4xv13vL/kQ8WSTClnB266VugNznX9PCr5dZJ2Gm/FI16CRUodCe0Bg=="
+    "value": "Vo9bA4Y95U4gmVW/oBHoPnowJVoaOAmwOzpnMJ36+nlzdbeRTUfis1KlDs87AO7xHzvxA1Q5QZi1OIc7hKm2BA=="
   }
 }
