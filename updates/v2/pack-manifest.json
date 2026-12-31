@@ -2,7 +2,7 @@
   "schema": 2,
   "name": "Sima 0.5",
   "version": "0.5",
-  "createdAt": "2026-12-31T11:54:10.069Z",
+  "createdAt": "2026-12-31T14:37:19.511Z",
   "baseUrl": "./files/0.5/",
   "files": [
     {
@@ -533,14 +533,14 @@
   ],
   "notice": "SimaCraft — авторская сборка Каспер. Без письменного согласия автора нельзя перезаливать лаунчер, оформление, сборку целиком или выдавать изменённую сборку за официальную. Права и лицензии сторонних модов принадлежат их авторам и сохраняют собственные условия распространения.",
   "launcher": {
-    "version": "0.2.10",
+    "version": "0.2.11",
     "path": "launcher/SimaCraft-Launcher.exe",
-    "size": 93357179,
-    "sha256": "ef133f753480b2f184a9512e9f98ad0c5494c9da11f31a05b75a9d96403e28b7"
+    "size": 93357987,
+    "sha256": "9e18a6bfcb0dcfbee70c19ee448822896eeab99f451c051eb0aab478de098476"
   },
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "7429c1a14bc2690d",
-    "value": "mEPM2W+wRggYZZwa5GcrjdlsRbaV3D9v9SmjIPIXNf4jg5vKg0EL3BNU4Et8UnVVCVYrGNcj8zuvkLC4kg/4BA=="
+    "value": "cJbYQZatfO6DTLYKHgLjDyvTnMuuVrUGfMuXjKyt0OiqQZpDQeicwyZnu0MwGG4ng0eUPPauwPG8mwboKAUiDg=="
   }
 }

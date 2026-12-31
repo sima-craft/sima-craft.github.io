@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "name": "Sima 0.8",
-  "version": "0.8",
-  "createdAt": "2026-12-31T11:54:10.069Z",
+  "name": "Sima 0.9",
+  "version": "0.9",
+  "createdAt": "2026-12-31T14:37:19.511Z",
   "baseUrl": "./files/0.6/",
   "minecraft": {
     "version": "26.3",
@@ -367,8 +367,8 @@
     },
     {
       "path": "mods/runicportals-mc26.3.jar",
-      "size": 3257363,
-      "sha256": "ba3fcf522bc197b8c2ecb4163087c14f1ca2096d336be1114fd14dcf48d06f19"
+      "size": 4489116,
+      "sha256": "10ab0ecba31bf70d30966229cb4273d49c94352e86bfc50a8818170eae5a7742"
     },
     {
       "path": "mods/seamlessportals-fabric-1.0.0.jar",
@@ -764,18 +764,48 @@
       "path": "shaderpacks/VertaLuxV6.zip",
       "size": 13138062,
       "sha256": "c03cf35e1c5641963835fb43cf54ac930a50599f03d82436862ac454d47b9c0d"
+    },
+    {
+      "path": "mods/simacraft_arcana-mc26.3.jar",
+      "size": 1799772,
+      "sha256": "04fb9c70f119cbdd0d58dcc9093f1da7fefbdb2078b9e2ad27ec863b34404e0e"
+    },
+    {
+      "path": "mods/simacraft_arcane_study-mc26.3.jar",
+      "size": 3973051,
+      "sha256": "c5bb3207d945941460d83a77829a1ae136de1a0366ee59f290411c6b08bd7a23"
+    },
+    {
+      "path": "mods/simacraft_astral-mc26.3.jar",
+      "size": 3240580,
+      "sha256": "5bd72cb37c92d15dc2a816ca852c5c263822c0cd81a6cdcf01c33095184781dd"
+    },
+    {
+      "path": "mods/simacraft_cinema-mc26.3.jar",
+      "size": 937731,
+      "sha256": "0f494e7162f87074aab16ff34a105741ec56784dc334297cdf7d3940934d6b0c"
+    },
+    {
+      "path": "mods/simacraft_emotes-mc26.3.jar",
+      "size": 1635856,
+      "sha256": "05ce8ebde4281f6f4eadb030ab11a06c4f7f08f1b5974d55593cd572f418b274"
+    },
+    {
+      "path": "mods/simacraft_recall-mc26.3.jar",
+      "size": 26904,
+      "sha256": "ea065a8f0879d945269a49afeafa2b9b3ce741ea613fe1ea7aac34ab606884d9"
     }
   ],
   "notice": "SimaCraft — авторская сборка Каспер. Без письменного согласия автора нельзя перезаливать лаунчер, оформление, сборку целиком или выдавать изменённую сборку за официальную. Права и лицензии сторонних модов принадлежат их авторам и сохраняют собственные условия распространения.",
   "launcher": {
-    "version": "0.2.10",
+    "version": "0.2.11",
     "path": "launcher/SimaCraft-Launcher.exe",
-    "size": 93357179,
-    "sha256": "ef133f753480b2f184a9512e9f98ad0c5494c9da11f31a05b75a9d96403e28b7"
+    "size": 93357987,
+    "sha256": "9e18a6bfcb0dcfbee70c19ee448822896eeab99f451c051eb0aab478de098476"
   },
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "7429c1a14bc2690d",
-    "value": "xgZDyqP0Fh0alxth9VH8+KBNnDTvEe2OniVL/o4cZlNAtuzJljZryJFKK9KUdgHdsxVumAJZzrPyeDgWctCLCA=="
+    "value": "Dukd227R1CWOcisvbjkfVOrrRJs0mo2XkntaCcvOIIL91uCD14Zeqe1AvmUS3PaVdBFXZovdpDiVpAofBOsUBg=="
   }
 }
