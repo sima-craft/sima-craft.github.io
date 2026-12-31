@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "name": "Sima 0.9",
-  "version": "0.9",
-  "createdAt": "2026-12-31T14:37:19.511Z",
+  "name": "Sima 0.9.1",
+  "version": "0.9.1",
+  "createdAt": "2026-12-31T21:52:37.514Z",
   "baseUrl": "./files/0.6/",
   "minecraft": {
     "version": "26.3",
@@ -127,8 +127,8 @@
     },
     {
       "path": "mods/SimaCraft-Voice-26.3.jar",
-      "size": 64459,
-      "sha256": "a7700bed589213f2627f045e3588b9d935f952ece59cb7554209d718c28e9e35"
+      "size": 85393,
+      "sha256": "9af3dadd1a432e899c119c88ab06782e4ce4b88e67fa276fcb18ce84a4ca401b"
     },
     {
       "path": "mods/SimaCraft-Wing-Sync-1.0.1+mc26.3.preview.jar",
@@ -691,11 +691,6 @@
       "sha256": "a1ac0530ca251a7d1398af36c95b4e4723bb32631903d93a690f9c741c377774"
     },
     {
-      "path": "mods/voicechat-fabric-2.6.28+26.3.jar",
-      "size": 5611486,
-      "sha256": "845938b6b9d6c73ecd97252fce303e1b30a883cee0fd1634681cff5a21c146f2"
-    },
-    {
       "path": "mods/winged_horse_armor-mc26.3.jar",
       "size": 65843,
       "sha256": "f44b4afa4f2cfff7a98b16be6899d535f2ddf7db24b9e1417552b77b385b8494"
@@ -806,6 +801,6 @@
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "7429c1a14bc2690d",
-    "value": "Dukd227R1CWOcisvbjkfVOrrRJs0mo2XkntaCcvOIIL91uCD14Zeqe1AvmUS3PaVdBFXZovdpDiVpAofBOsUBg=="
+    "value": "TMswZ45fxE5SkODEgvfVs/tyZeMkVCaqi51JBvvLEZdTtuzhtUl3lXwfwd8QzVCO6W2L29tJUSq4cQs74f9kBA=="
   }
 }
