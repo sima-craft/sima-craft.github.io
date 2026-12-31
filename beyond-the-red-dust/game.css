@@ -1,0 +1,126 @@
+.mars {
+  --night: #111424;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin-block: 34px 46px;
+  border-radius: 28px;
+  background: var(--night);
+  color: #fff9f3;
+  box-shadow: 0 18px 48px #29182d21;
+}
+.horizon {
+  position: absolute;
+  z-index: -2;
+  left: 28%;
+  height: 100%;
+  max-width: none;
+  width: auto;
+}
+.mars::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, var(--night) 28%, #111424e8 34%, #111424a1 43%, transparent 59%);
+}
+.intro { padding: clamp(40px, 4.3vw, 64px); }
+.build {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 24px;
+  font-size: .75rem;
+  font-weight: 720;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: #ffbf92;
+}
+.build::before { content: ""; width: 28px; height: 2px; background: #ffa76b; }
+.mars h1 {
+  margin: 0;
+  font-size: clamp(3.6rem, 6.15vw, 5.7rem);
+  line-height: .96;
+  letter-spacing: -.035em;
+  font-weight: 760;
+}
+.mars h1 span { display: block; color: #ffab73; }
+.description { max-width: min(41vw, 432px); font-size: 1.07rem; line-height: 1.6; margin: 24px 0 30px; color: #edebf6; }
+.actions { display: flex; align-items: center; gap: 24px; }
+.get-game { background: #ffad74; color: #251a21; min-height: 54px; padding-inline: 24px; font-size: 1rem; }
+.get-game:hover { background: #ffc098; }
+.guide { font-weight: 620; font-size: .92rem; }
+.guide span { margin-left: 4px; color: #ffb885; }
+.guide:hover { text-decoration: underline; text-underline-offset: 4px; }
+.spec { color: #c2c3d2; font-size: .85rem; margin: 16px 0 0; }
+.gallery { margin-bottom: 48px; }
+.gallery h2 { font-size: clamp(1.55rem, 2.5vw, 2.15rem); letter-spacing: -.04em; margin: 0 0 20px; }
+.shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.shots a { cursor: zoom-in; overflow: hidden; border-radius: 16px; background: #181929; }
+.shots img { width: 100%; aspect-ratio: 16/10; object-fit: cover; transition: transform .3s ease; }
+.shots a:hover img { transform: scale(1.05); }
+.viewer {
+  padding: 0;
+  border: none;
+  border-radius: 15px;
+  width: fit-content;
+  max-width: 94vw;
+  background: #111424;
+  color: white;
+}
+.viewer::backdrop { background: #0c0c19df; }
+.viewer img { margin: auto; max-width: 94vw; max-height: 77vh; }
+.controls { display: flex; align-items: center; padding: 10px; gap: 10px; }
+.controls span { flex: 1; text-align: center; font-size: .9rem; }
+.controls button {
+  border-radius: 10px;
+  width: 42px;
+  height: 42px;
+  border: 0;
+  background: #282d41;
+  color: white;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+.controls button:hover { background: #424766; }
+.mars :focus-visible, .controls :focus-visible { outline-color: #ffbf92; }
+.steps a { color: var(--blue); }
+.steps a:hover { text-decoration: underline; }
+.official-file { overflow-wrap: anywhere; }
+.official-file small { margin-top: 5px; line-height: 1.55; color: #58657b; }
+.checksum details { flex-shrink: 0; }
+@media (min-width: 761px) and (max-width: 1000px) {
+  .intro { padding: 34px; }
+  .description { max-width: 335px; font-size: 1rem; }
+  .horizon { left: 21%; }
+  .mars::before { background: linear-gradient(90deg, var(--night) 21%, #111424df 35%, transparent 66%); }
+  .actions { gap: 16px; }
+  .get-game { font-size: .93rem; padding-inline: 16px; }
+  .guide { font-size: .85rem; }
+  .shots { gap: 10px; }
+}
+@media (max-width: 760px) {
+  .mars { border-radius: 20px; margin-block: 20px 30px; }
+  .horizon { position: relative; left: 0; width: 100%; height: auto; }
+  .mars::before { display: none; }
+  .intro { padding: 14px 24px 30px; position: relative; }
+  .intro::before { content: ""; position: absolute; inset: -9vw 0 100%; background: linear-gradient(transparent, var(--night)); }
+  .build { font-size: .7rem; margin-bottom: 16px; }
+  .mars h1 { font-size: clamp(2.6rem, 11.6vw, 4rem); }
+  .description { max-width: none; font-size: .97rem; margin: 18px 0 24px; }
+  .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .shots a { border-radius: 11px; }
+  .gallery { margin-bottom: 28px; }
+  .install { grid-template-columns: 1fr; }
+  .spec { font-size: .77rem; }
+}
+@media (max-width: 520px) {
+  .actions { flex-direction: column; gap: 18px; }
+  .get-game { width: 100%; padding-inline: 8px; }
+  .spec { text-align: center; }
+}
+@media (max-width: 380px) {
+  .intro { padding-inline: 18px; }
+  .spec { font-size: .71rem; }
+  .build { letter-spacing: .08em; }
+}

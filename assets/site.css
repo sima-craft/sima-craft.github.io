@@ -164,6 +164,20 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .footer-note { flex-basis: 100%; margin-left: 0; text-align: left; line-height: 1.5; }
 }
 
+@media (max-width: 880px) {
+  .site-header { position: static; }
+  .header-inner { flex-wrap: wrap; gap: 12px; padding-block: 14px; }
+  .site-nav { order: 3; width: 100%; gap: clamp(12px, 4vw, 22px); border-top: 1px solid var(--line); padding-top: 5px; }
+  .site-nav a { white-space: nowrap; font-size: clamp(.795rem, 3.9vw, .95rem); }
+}
+
+@media (max-width: 380px) {
+  .header-inner { gap: 9px; }
+  .wordmark { font-size: 1rem; gap: 6px; }
+  .header-download { padding-inline: 8px; }
+  .site-nav { gap: 11px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
