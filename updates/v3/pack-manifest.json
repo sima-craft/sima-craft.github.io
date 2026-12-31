@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "name": "Sima 0.7",
-  "version": "0.7",
-  "createdAt": "2026-12-30T13:10:16.933Z",
+  "name": "Sima 0.8",
+  "version": "0.8",
+  "createdAt": "2026-12-31T11:54:10.069Z",
   "baseUrl": "./files/0.6/",
   "minecraft": {
     "version": "26.3",
@@ -432,8 +432,8 @@
     },
     {
       "path": "mods/simacraft_catalog-mc26.3.jar",
-      "size": 40519,
-      "sha256": "5ce62e7441f36dddb4333f7f5d7d94d95590a35c06a5238d87908ce1139d9f49"
+      "size": 190414,
+      "sha256": "102d4868ed0e040ca8c4994a57adcf2273f340adcaceabb91d362a90d59fe910"
     },
     {
       "path": "mods/simacraft_cats-mc26.3.jar",
@@ -472,8 +472,8 @@
     },
     {
       "path": "mods/simacraft_free_placement-mc26.3.jar",
-      "size": 26063,
-      "sha256": "9623156a4fbd0c8303b194a0a115c835b4212364ee3fcb8a2beb01d42b30c18e"
+      "size": 25423,
+      "sha256": "3e5d8d237f72d8382e960a9f86b6c322778f819acdf787b46e2f7cd16647ca62"
     },
     {
       "path": "mods/simacraft_fresh_world_start-mc26.3.jar",
@@ -527,8 +527,8 @@
     },
     {
       "path": "mods/simacraft_pantry-mc26.3.jar",
-      "size": 1050596,
-      "sha256": "9af9cdea7f0d47d964146e09c70a385d22de5aaaeb19e906561fd845e6be92cb"
+      "size": 1168469,
+      "sha256": "c3ddd97ab18ef52e9e272e77d015806d9a30226db536cab17de0a23e3301516e"
     },
     {
       "path": "mods/simacraft_path_support-mc26.3.jar",
@@ -662,8 +662,8 @@
     },
     {
       "path": "mods/simacraft_windows-mc26.3.jar",
-      "size": 24211764,
-      "sha256": "82d80f7bc4015da035db90da2de953509722e3c818a2b82b15edf234f839be5d"
+      "size": 24380997,
+      "sha256": "b6a0e3831b2ffc4be5f323ec66f3ae32fd7da26ba3a4980f9dfbe62c5ce48861"
     },
     {
       "path": "mods/simacraft_winterfest-mc26.3.jar",
@@ -768,14 +768,14 @@
   ],
   "notice": "SimaCraft — авторская сборка Каспер. Без письменного согласия автора нельзя перезаливать лаунчер, оформление, сборку целиком или выдавать изменённую сборку за официальную. Права и лицензии сторонних модов принадлежат их авторам и сохраняют собственные условия распространения.",
   "launcher": {
-    "version": "0.2.9",
+    "version": "0.2.10",
     "path": "launcher/SimaCraft-Launcher.exe",
-    "size": 93357292,
-    "sha256": "99835d7fd43e2f135ba044c896a16c36c2a80ffc57c3183877940c3805b81c42"
+    "size": 93357179,
+    "sha256": "ef133f753480b2f184a9512e9f98ad0c5494c9da11f31a05b75a9d96403e28b7"
   },
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "7429c1a14bc2690d",
-    "value": "Vo9bA4Y95U4gmVW/oBHoPnowJVoaOAmwOzpnMJ36+nlzdbeRTUfis1KlDs87AO7xHzvxA1Q5QZi1OIc7hKm2BA=="
+    "value": "xgZDyqP0Fh0alxth9VH8+KBNnDTvEe2OniVL/o4cZlNAtuzJljZryJFKK9KUdgHdsxVumAJZzrPyeDgWctCLCA=="
   }
 }
